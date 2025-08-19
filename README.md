@@ -1,6 +1,7 @@
 # Cognitive Biases Interactive (CBI)
 
 An interactive Streamlit application for exploring cognitive science and cognitive biases in a fun, experimental way.
+Part of my course on [Applied Decision Science](https://www.udemy.com/course/applied-decision-science/?referralCode=AB3064466802BF38A64E)
 
 ## Features
 
